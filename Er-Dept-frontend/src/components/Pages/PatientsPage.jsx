@@ -3,7 +3,7 @@ import React, { useState, useEffect, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { Search, Filter, Users, Heart, ChevronRight, ArrowLeft, ChevronDown } from "lucide-react";
 import { useAuth } from "../Auth/Authprovider";
-import { supabaseclient } from "../Config/supabase";
+import { supabase } from "../Config/supabase";
 import { useToast } from "../Context/ToastContext";
 
 const PatientsPage = () => {

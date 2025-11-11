@@ -18,7 +18,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { useToast } from "../Context/ToastContext";
-import { supabaseclient } from "../Config/supabase";
+import { supabase } from "../Config/supabase";
 
 const AppointmentsPage = () => {
   const navigate = useNavigate();

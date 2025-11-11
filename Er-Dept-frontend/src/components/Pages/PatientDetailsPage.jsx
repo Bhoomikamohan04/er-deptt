@@ -26,7 +26,7 @@ import {
   Scan,
 } from "lucide-react";
 import { useToast } from "../Context/ToastContext";
-import { supabaseclient } from "../Config/supabase";
+import { supabase } from "../Config/supabase";
 import { useAuth } from "../Auth/Authprovider";
 import SummaryForm from "../Summary/SummaryForm";
 import { format } from "date-fns";
