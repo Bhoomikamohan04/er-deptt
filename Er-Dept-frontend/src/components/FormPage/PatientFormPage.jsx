@@ -20,7 +20,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { useToast } from "../Context/ToastContext";
-import { supabaseclient } from "../Config/supabase";
+import { supabase } from "../Config/supabase";
 import { supabaseAdmin } from "../Config/supabase-admin";
 import { PencilLine } from "lucide-react";
 import OutPatientCaseSheet from "../Forms/OutPatientCaseSheet";

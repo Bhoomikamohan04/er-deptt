@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { supabaseclient } from "../Config/supabase";
+import { supabase } from "../Config/supabase";
 import {
   Search,
   Filter,
@@ -48,7 +48,7 @@ const LabReports = () => {
     const fetchReports = async () => {
       setLoading(true);
       try {
-        const { data, error } = await supabaseclient
+        const { data, error } = await supabase
           .from("lab_reports")
           .select(
             `
@@ -88,7 +88,7 @@ const LabReports = () => {
   const refreshReports = async () => {
     setLoading(true);
     try {
-      const { data, error } = await supabaseclient
+      const { data, error } = await supabase
         .from("lab_reports")
         .select(
           `

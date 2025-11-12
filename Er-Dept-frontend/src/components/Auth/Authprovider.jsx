@@ -19,7 +19,7 @@ export const AuthProvider = ({ children }) => {
       const {
         data: { session },
         error,
-      } = await supabaseclient.auth.getSession();
+      } = await supabase.auth.getSession();
 
       if (error) {
         console.warn("Session fetch error", error.message);
@@ -33,7 +33,7 @@ export const AuthProvider = ({ children }) => {
 
     getUser();
 
-    const { data: listeners } = supabaseclient.auth.onAuthStateChange((_event, session) => {
+    const { data: listeners } = supabase.auth.onAuthStateChange((_event, session) => {
       if (session?.user) {
         setUser(session.user);
         setRole(session.user.user_metadata?.role || null);
